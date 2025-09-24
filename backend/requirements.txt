@@ -1,0 +1,4 @@
+parlant
+asyncio
+python-dotenv
+google-cloud-aiplatform

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "qa_search_methods",
+    "question": "どんな検索方法がありますか？",
+    "vietnamese_question": "Có những phương thức tìm kiếm nào?",
+    "answer": "地域・駅・業種・取扱商材・サービスの特徴からリサイクルショップ・質屋を検索できます。 リサイクルショップを検索",
+    "frontend_content": "[Tìm kiếm cửa hàng tái chế](https://oikura.jp/search)"
+  },
+  {
+    "id": "qa_shop_not_found",
+    "question": "ショップが見つかりません",
+    "vietnamese_question": "Tôi không tìm thấy cửa hàng",
+    "answer": "検索方法を変えても結果が0件の場合は、まだその地域・条件でのショップが登録されていません。ご了承ください。 リサイクルショップを検索",
+    "frontend_content": "[Tìm kiếm cửa hàng tái chế](https://oikura.jp/search)"
+  },
+  {
+    "id": "qa_what_is_assessment",
+    "question": "買取査定とは何ですか？",
+    "vietnamese_question": "Thẩm định giá mua là gì?",
+    "answer": "不要になった品物をオンラインで登録すると、買取可能な買取業者から買取金額の見積りが届く無料サービスです。\n\n手間なく買取価格や取引条件を比較できます。 一括査定依頼をする",
+    "frontend_content": "[Yêu cầu thẩm định hàng loạt](https://oikura.jp/assessment)"
+  },
+  {
+    "id": "qa_what_items_assessed",
+    "question": "どういう品物を査定してくれますか？",
+    "vietnamese_question": "Những loại hàng hóa nào được thẩm định?",
+    "answer": "中古品・不要品全般をお取り扱いしています。古すぎたり、故障している電化製品など、再販ができないと買取業者が判断した商品は見積りがでないこともあります。\n手間なく無料で査定依頼できるので、お気軽にご利用ください。 一括査定依頼をする",
+    "frontend_content": "[Yêu cầu thẩm định hàng loạt](https://oikura.jp/assessment)"
+  },
+  {
+    "id": "qa_assessment_request_method",
+    "question": "買取査定の依頼方法は？",
+    "vietnamese_question": "Phương thức yêu cầu thẩm định giá là gì?",
+    "answer": "一括査定依頼の画面に沿って操作するだけで、手間なく簡単に買取査定依頼ができます。 一括査定依頼をする",
+    "frontend_content": "[Yêu cầu thẩm định hàng loạt](https://oikura.jp/assessment)"
+  },
+  {
+    "id": "qa_unknown_category",
+    "question": "どのカテゴリで依頼を出せばよいのか分かりません",
+    "vietnamese_question": "Tôi không biết nên gửi yêu cầu ở danh mục nào",
+    "answer": "カテゴリが分からない場合は、商品と近いと思うカテゴリをご選択ください。\nカテゴリが間違っていても商品名をしっかりご登録いただければ見積りすることが可能です。",
+    "frontend_content": "![Hình minh họa danh mục](https://oikura.jp/guide/images/v2/img_guide_about_1_pc.png)"
+  },
+  {
+    "id": "qa_unknown_purchase_method",
+    "question": "どの買取方法を選べばよいのか分かりません",
+    "vietnamese_question": "Tôi không biết nên chọn phương thức thu mua nào",
+    "answer": "出張買取：自宅まで買取業者に来てもらって、商品の搬出をしてもらう方法です。大型商品や重量のある商品、商品数が多い場合などにおすすめです。\n宅配買取：自分で商品を梱包して、買取業者に発送する方法です。梱包材を用意したり、送料を負担してくれる買取業者もいます。\n店頭買取：お店まで自分で商品を持っていく買取方法です。出張・宅配買取での対応が難しい商品でも店頭であれば買取りが可能になる場合もあります。\n選択した買取方法以外でも買取可能な場合は、別の買取方法での見積結果もお届けしますのでご安心ください。",
+    "frontend_content": "![Hình minh họa phương thức thu mua](https://oikura.jp/guide/images/v2/img_guide_osusume_1.png)"
+  },
+  {
+    "id": "qa_add_product_info_after_request",
+    "question": "査定依頼後に商品情報を追加したい",
+    "vietnamese_question": "Tôi muốn thêm thông tin sản phẩm sau khi đã gửi yêu cầu thẩm định",
+    "answer": "マイページにログインして、「商品情報」から該当商品を選択すると編集することが可能です。\n必須項目だけではなく、任意項目の情報も登録するとより正確な見積結果が届きます。",
+    "frontend_content": "[Truy cập trang cá nhân](https://oikura.jp/mypage)"
+  },
+  {
+    "id": "qa_after_assessment_request",
+    "question": "査定依頼を出した後はどうすればよいですか？",
+    "vietnamese_question": "Sau khi gửi yêu cầu thẩm định thì tôi nên làm gì?",
+    "answer": "査定依頼の完了時にマイページへのログイ情報が記載されているメールをお送りしています。\nマイページにログインすると、商品情報の編集や見積結果を確認できます。見積結果が届くと、希望する買取業者とチャットで詳細を確認することも可能です。\n※見積結果が届くまでに数日かかる場合もあります。",
+    "frontend_content": "[Truy cập trang cá nhân](https://oikura.jp/mypage)"
+  },
+  {
+    "id": "qa_view_assessment_result",
+    "question": "見積結果画面の見方",
+    "vietnamese_question": "Cách xem màn hình kết quả thẩm định",
+    "answer": "見積結果はマイページで確認できます。\nマイページにログインして、該当の見積もりを選択すると、査定額や買取業者からのメッセージなどが確認できます。\nまた、チャット機能で見積りをだした買取業者と直接やりとりすることができます。",
+    "frontend_content": "[Truy cập trang cá nhân](https://oikura.jp/mypage)"
+  },
+  {
+    "id": "qa_assessment_email_not_received",
+    "question": "見積結果メールが届きません",
+    "vietnamese_question": "Tôi không nhận được email kết quả thẩm định",
+    "answer": "以下の原因が考えられます。\n・まだ見積結果がでていない\n　まだ見積結果をだした買取業者がいない場合はメールが届きません。見積期間が終了するまでお待ち下さい。\n・迷惑メールだと判断された \n　迷惑メールとして自動振り分けされてしまう場合があります。迷惑メールフォルダをご確認ください。\n・受信できない設定になっている。 \n　メール設定から以下メールアドレスを受信可能な状態にご設定ください。\n　service@oikura.jp\n・査定依頼時に登録したメールアドレスが間違っている\n　査定依頼後にメールアドレスの変更はできません。お問い合わせフォームよりご連絡ください。",
+    "frontend_content": "[Liên hệ qua biểu mẫu](https://oikura.jp/contact)"
+  },
+  {
+    "id": "qa_no_answer_after_period",
+    "question": "見積期間を過ぎても見積回答がなかったときは？",
+    "vietnamese_question": "Hết thời gian thẩm định mà vẫn không có câu trả lời thì sao?",
+    "answer": "ご登録いただいた商品情報では買取可否の判断がつかなかったり、再販できない品物であると買取業者が判断した場合は見積りがでません。見積りがでない場合は、その旨を見積期間終了時にメールでご連絡しています。",
+    "frontend_content": ""
+  },
+  {
+    "id": "qa_delete_assessment_request",
+    "question": "査定依頼を削除したい",
+    "vietnamese_question": "Tôi muốn xóa yêu cầu thẩm định",
+    "answer": "見積期間が終了している場合は、見積返信をしていない店舗から個人情報を含む全ての情報がすでに削除されておりますので手続き不要です。\n１．画面右上部の「削除」をタップ\n２．該当する査定依頼の「削除する」をタップして「はい」を選択\n査定依頼が取消され、未返信の店舗から個人情報を含む全ての情報が削除されます。\n※マイページから全ての情報が閲覧できなくなりますのでご注意ください",
+    "frontend_content": "[Truy cập trang cá nhân](https://oikura.jp/mypage)"
+  },
+  {
+    "id": "qa_unsolicited_assessment_result",
+    "question": "査定依頼をしていないのに見積結果が届いた",
+    "vietnamese_question": "Tôi không yêu cầu thẩm định nhưng lại nhận được kết quả",
+    "answer": "第3者があなたのEメールアドレスを使用して査定依頼を出した可能性があります。\nお手数をお掛けいたしますが、お問い合わせフォームよりご連絡ください。",
+    "frontend_content": "[Liên hệ qua biểu mẫu](https://oikura.jp/contact)"
+  },
+  {
+    "id": "qa_location_selection_issue",
+    "question": "買取依頼の際、所在地の都道府県を選択しても、市町村区が変わらない",
+    "vietnamese_question": "Khi yêu cầu thu mua, chọn tỉnh thành nhưng quận huyện không thay đổi",
+    "answer": "ブラウザのJavaスクリプトを有効にしてください。設定を đổiされた後は、念の為ブラウザを再起動してください。",
+    "frontend_content": "![Hình minh họa cài đặt JavaScript](https://oikura.jp/guide/images/v2/img_guide_usage_satei6.png)"
+  },
+  {
+    "id": "qa_cookie_error",
+    "question": "Cookie（クッキー）の設定に関してエラーが出る",
+    "vietnamese_question": "Có lỗi liên quan đến cài đặt Cookie",
+    "answer": "ブラウザの「Cookie（クッキー）」の設定を有効にしてください。設定を変更された後は、念のためブラウザを再起動してください。",
+    "frontend_content": "![Hình minh họa cài đặt Cookie](https://oikura.jp/shopsupport/wp-content/uploads/2022/08/1658712176241-shopsupport_%E5%8A%A0%E7%9B%9F%E5%BA%97%E3%83%9A%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%A5%E3%83%BC%E8%B2%B7%E5%8F%96%E3%81%AE%E3%81%BF_PC_960_310-2.png)"
+  },
+  {
+    "id": "qa_session_expired_error",
+    "question": "「セッションの有効期限が切れています」という エラーが出る",
+    "vietnamese_question": "Có lỗi 'Phiên làm việc đã hết hạn'",
+    "answer": "買取依頼画面などセキュリティで保護されたページを表示させた後、一定時間（２時間）ページへのアクセスがない場合、自動的にセッションを切断するためこのメッセージが表示されます。画面の指示に従って、再度ページの表示をお願いします。\nまた、ブラウザのウインドウを複数開いて各々でページを表示させた場合、時間に関係なくエラーが表示されることがあります。この場合には一旦全てのブラウザを閉じてください。次からはブラウザを１つのみ起動しご利用ください。",
+    "frontend_content": ""
+  },
+  {
+    "id": "qa_system_error",
+    "question": "システムエラーが出るのですが",
+    "vietnamese_question": "Có lỗi hệ thống",
+    "answer": "システムエラーが発生した場合は、エラー表示またはシステムが表示するヘルプなどに従って、操作をすすめてください。",
+    "frontend_content": ""
+  },
+  {
+    "id": "qa_congestion_error",
+    "question": "「混雑している」とエラーが出てしまう",
+    "vietnamese_question": "Có lỗi 'Hệ thống đang bận'",
+    "answer": "「おいくら」からメールでご案内したURLにアクセスいただく際、URLの長さが受信メールの１行を超えて折り返し表示になっているような場合に、正しいURLにアクセスしていないため、このエラーが表示されることがあります。\n正しいURLをブラウザ上でご指定いただくようお願いします。",
+    "frontend_content": ""
+  },
+  {
+    "id": "qa_error_not_resolved",
+    "question": "いろいろ試したが、いまだにエラーが解消されない場合",
+    "vietnamese_question": "Đã thử nhiều cách nhưng lỗi vẫn chưa được khắc phục",
+    "answer": "お手数をお掛けいたしますが、お問い合わせフォームより以下内容をご連絡ください。\n1. 現在お使いのOSのバージョン\n2. ブラウザの種類およびバージョン\n3. パーソナルファイアーウォール系ソフトの有無\n4.「どの画面で」（エラーの出るURL）\n5.「何をすると」（入力内容を教えてください。）\n6.「どんなエラーが出るのか」（エラーコードとエラー発生時間）",
+    "frontend_content": "[Liên hệ qua biểu mẫu](https://oikura.jp/contact)"
+  }
+]

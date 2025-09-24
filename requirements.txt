@@ -1,0 +1,3 @@
+parlant
+python-dotenv
+google-cloud-aiplatform
